@@ -1,0 +1,6 @@
+@task_managementAPI_HostAddress = http://localhost:5187
+
+GET {{task_managementAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
